@@ -1,0 +1,28 @@
+text,sentiment,category
+Excellent product quality,positive,product
+The item works perfectly,positive,product
+Very durable and useful,positive,product
+Product is acceptable,neutral,product
+The item is average,neutral,product
+Product matches description,neutral,product
+The item arrived broken,negative,product
+Poor product quality,negative,product
+The device stopped working,negative,product
+Delivery was fast,positive,delivery
+Package arrived early,positive,delivery
+Excellent shipping experience,positive,delivery
+Delivery arrived as scheduled,neutral,delivery
+Shipping took the expected time,neutral,delivery
+Package arrived today,neutral,delivery
+Delivery was very late,negative,delivery
+My package never arrived,negative,delivery
+Shipping was delayed,negative,delivery
+Support was helpful,positive,service
+Excellent customer service,positive,service
+Staff resolved my issue quickly,positive,service
+Support answered my question,neutral,service
+Service was average,neutral,service
+Staff provided standard assistance,neutral,service
+Support ignored my complaint,negative,service
+Terrible customer service,negative,service
+Staff were rude,negative,service
